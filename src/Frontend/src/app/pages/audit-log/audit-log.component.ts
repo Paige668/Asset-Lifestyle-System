@@ -51,6 +51,6 @@ export class AuditLogComponent implements OnInit {
     constructor(private http: HttpClient) { }
 
     ngOnInit() {
-        this.http.get<AuditLog[]>('http://localhost:8080/api/Audit').subscribe(data => this.logs = data);
+        this.http.get<AuditLog[]>('/api/Audit').subscribe(data => this.logs = data);
     }
 }

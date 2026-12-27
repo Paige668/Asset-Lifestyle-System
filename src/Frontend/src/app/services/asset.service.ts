@@ -23,7 +23,7 @@ export interface Transaction {
     providedIn: 'root'
 })
 export class AssetService {
-    private apiUrl = 'http://localhost:8080/api'; // Direct to Backend Container
+    private apiUrl = '/api'; // same origin: nginx (or the dev proxy) forwards /api
 
     constructor(private http: HttpClient) { }
 

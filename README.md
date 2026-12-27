@@ -49,7 +49,7 @@ A small IT asset management demo built with ASP.NET Core 8, EF Core, SQL Server 
     npm start
     ```
 
-    Then open <http://localhost:4200>. The frontend calls the API at `http://localhost:8080`.
+    Then open <http://localhost:4200>. The frontend calls `/api` on its own address, and the dev server forwards those requests to the API at `http://localhost:8080` (`proxy.conf.json`).
 
 ### User Guide
 

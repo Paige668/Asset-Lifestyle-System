@@ -143,7 +143,7 @@ The script will:
    - Swagger UI is enabled only in the Development environment, so this deployment does not serve it.
 
 4. **Frontend**:
-   - The Angular frontend is not deployed by this script. Run it locally as described in the README; it calls the API at `http://localhost:8080`.
+   - The Angular frontend is not deployed by this script. Run it locally as described in the README; the dev server forwards `/api` to `http://localhost:8080`.
 
 ---
 
